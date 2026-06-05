@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Saima Makeup Studio | Luxury Bridal Services</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Saima <span>Makeup Studio</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Luxury Bridal Makeup</h1>
+            <p>
+                Welcome to Saima Makeup Studio. We create elegant bridal looks 
+                with modern beauty styling and premium bridal makeover services.
+            </p>
+            <a href="#contact" class="btn">Book Now</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="image-box">
+                <!-- Aapki Hero Image -->
+                <img src="./bridal.jpeg" alt="Bridal Makeup">
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION (Is ki ID 'services' hai taake upar wala button yahan scroll kare) -->
+    <section class="services-section" id="services">
+        <h2 class="section-title">Our Professional Services</h2>
+        <p class="sub-text">Complete bridal, party, and beauty care with premium products.</p>
+
+        <div class="services-container">
+            <!-- BRIDAL -->
+            <div class="service-box">
+                <h3>👰 Bridal Makeup</h3>
+                <ul>
+                    <li>Engagement & Mehndi</li>
+                    <li>Barat & Walima Makeup</li>
+                    <li>Nikah & Reception</li>
+                    <li>Photoshoot Bridal Look</li>
+                </ul>
+            </div>
+
+            <!-- PARTY -->
+            <div class="service-box">
+                <h3>💃 Party Makeup</h3>
+                <ul>
+                    <li>Soft Glam & HD Makeup</li>
+                    <li>Full Glam Makeup</li>
+                    <li>Natural Look</li>
+                    <li>Evening/Event Makeup</li>
+                </ul>
+            </div>
+
+            <!-- HAIR & SKIN -->
+            <div class="service-box">
+                <h3>💇 Hair & Beauty</h3>
+                <ul>
+                    <li>Bridal Hairstyling</li>
+                    <li>Facial & Skin Polishing</li>
+                    <li>Manicure & Pedicure</li>
+                    <li>Mehndi Designs</li>
+                </ul>
+            </div>
+
+            <!-- HOME SERVICE -->
+            <div class="service-box">
+                <h3>🏠 Home Services</h3>
+                <ul>
+                    <li>Home Bridal Makeup</li>
+                    <li>Home Party Makeup</li>
+                    <li>Doorstep Beauty Setup</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery" id="gallery">
+        <h2 class="section-title">Bridal Gallery</h2>
+        <div class="gallery-container">
+            <div class="gallery-box"><img src="./bridal.jpeg" alt="Gallery 1"></div>
+            <div class="gallery-box"><img src="./bridal w.jpeg" alt="Gallery 2"></div>
+            <div class="gallery-box"><img src="./bridal m.jpeg" alt="Gallery 3"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT & PRICING -->
+    <section class="contact-area" id="contact">
+        <div class="contact-flex">
+            <!-- Booking Form -->
+          <div class="contact-form">
+
+    <h2>Book Appointment</h2>
+
+    <!-- 🔥 ONLY ONE FORM -->
+    <form id="bookingForm">
+
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <input type="date" id="date" required>
+
+        <select id="package">
+            <option disabled selected>Select Package</option>
+            <option>Party Makeup - 5500 PKR</option>
+            <option>Normal Makeup - 3500 PKR</option>
+            <option>Bridal Package - Contact for Price</option>
+        </select>
+
+        <textarea id="message" placeholder="Extra Details"></textarea>
+
+        <button type="submit" class="btn">Submit Booking</button>
+
+    </form>
+
+</div>
+
+            <!-- Pricing Info -->
+            <div class="pricing-card">
+                <h3>Our Packages</h3>
+                <div class="price-row"><span>Party Makeup</span> <span>5500 PKR</span></div>
+                <div class="price-row"><span>Normal Makeup</span> <span>3500 PKR</span></div>
+                <div class="info-note">
+                    <p>✨ Hair Styling Included</p>
+                    <p>📍 Home Service Available</p>
+                    <p>📞 03280740364</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Saima Makeup Studio | All Rights Reserved</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

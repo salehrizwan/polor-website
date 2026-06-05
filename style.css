@@ -1,0 +1,282 @@
+/* --- 1. GOOGLE FONTS & RESET --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Is se menu click par smooth scrolling hogi */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaf9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- 2. NAVBAR --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #deab90; /* Rose Gold color */
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 30px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #deab90;
+}
+
+/* --- 3. HERO SECTION --- */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background: linear-gradient(135deg, #fff5f2 0%, #f7e1d7 100%);
+    min-height: 85vh;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #deab90;
+    color: #fff;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: 0.4s;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(222, 171, 144, 0.3);
+}
+
+.btn:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.image-box img {
+    width: 380px;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 190px 190px 20px 20px; /* Modern Arch Shape */
+    border: 12px solid white;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* --- 4. SERVICES SECTION --- */
+.services-section {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    color: #777;
+    margin-bottom: 50px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.service-box {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-align: left;
+    transition: 0.3s;
+    border-bottom: 4px solid transparent;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    border-bottom: 4px solid #deab90;
+}
+
+.service-box h3 {
+    color: #deab90;
+    margin-bottom: 15px;
+}
+
+.service-box ul {
+    list-style: none;
+}
+
+.service-box ul li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f9f9f9;
+    font-size: 14px;
+}
+
+/* --- 5. GALLERY SECTION (Proper Frames) --- */
+.gallery {
+    padding: 80px 8%;
+    background: #fff;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-box {
+    height: 500px; /* Fixed Height for all images */
+    overflow: hidden;
+    border-radius: 15px;
+    border: 8px solid #fdf2ee; /* Frame look */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.gallery-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image frame mein barabar fit hogi */
+    transition: 0.5s ease;
+}
+
+.gallery-box:hover img {
+    transform: scale(1.1);
+}
+
+/* --- 6. CONTACT & PRICING AREA --- */
+.contact-area {
+    padding: 100px 8%;
+    background-color: #fffaf9;
+}
+
+.contact-flex {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.contact-form {
+    flex: 1.5;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+}
+
+.contact-form input, 
+.contact-form select, 
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    font-family: inherit;
+    outline: none;
+}
+
+.pricing-card {
+    flex: 1;
+    background: #2d2d2d;
+    color: #fff;
+    padding: 45px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pricing-card h3 {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #deab90;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid #444;
+}
+
+.info-note {
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+.info-note p {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+/* --- 7. FOOTER --- */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #f4f4f4;
+    color: #777;
+    font-size: 14px;
+}
+
+/* --- 8. RESPONSIVE DESIGN --- */
+@media (max-width: 992px) {
+    .hero { flex-direction: column; text-align: center; padding-top: 40px; }
+    .hero-text { padding-right: 0; margin-bottom: 50px; }
+    .hero-text h1 { font-size: 40px; }
+    .image-box img { width: 300px; height: 400px; }
+    .nav-links { display: none; } /* Mobile par menu hide (Ham menu add kiya ja sakta hai) */
+}
